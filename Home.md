@@ -22,3 +22,11 @@ Just like the good old days of MP3 ripping - but with a modern twist.
     </td>
   </tr>
 </table>
+
+---
+
+## Content
+- [Getting Started](https://icysnex.github.io/Melora/guide/getting-started.html)
+- [Plugin Development](https://icysnex.github.io/Melora/plugin-development/getting-started.html)
+- [Plugin API Reference](https://icysnex.github.io/Melora/plugin-api-reference/)
+- [Plugin Collection](https://icysnex.github.io/Melora/plugin-collection/)
