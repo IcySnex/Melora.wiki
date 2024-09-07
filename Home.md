@@ -1,4 +1,4 @@
-# Melora
+## Melora
 Just like the good old days of MP3 ripping - but with a modern twist.
 
 ## Powerful Music-Downloading
