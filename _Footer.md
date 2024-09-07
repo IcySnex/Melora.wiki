@@ -1,0 +1,1 @@
+All Guides can be found on the official Melora website: https://icysnex.github.io/Melora/
